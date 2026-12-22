@@ -167,7 +167,7 @@ On October 6, I waited for the precipitate in my sample bottle to settle before 
 
 ## Author Contributions & Workflow
 
-- **Fieldwork & Original Research Design:** I conducted the October 6 field sampling at East River Mile 6, formulated the research questions, collected the class dataset, and took the site photographs. I also personally wrote all the code in this repository.
+- **Fieldwork & Original Research Design:** I conducted the October 6 field sampling at East River Mile 6, formulated the research questions, collected the class dataset, and took the site photographs.
 - **Analytical Framework:** The five-step analytical framework—including dataset selection and statistical methods—was designed on December 3 when restructuring the report (which corresponds to Part 1 of the project website). The Jupyter notebooks were recomputed following this structure.
 - **Repository & Documentation Update (PR #1, Dec 11):** As recorded in the commit history, Claude assisted with consolidating my paper, new data, and site photos onto GitHub, as well as reviewing and explaining my code during development.
 
